@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-11-30T21:42:01Z",
+ "generated_at": "2026-12-01T10:13:19Z",
  "user_agent": "HaveSick/0.2 (personal family wait-time viewer; +https://github.com/ittonywong/havesick)",
  "sources": {
   "whitecross": {
    "name": "White Cross (Auckland & Whangārei)",
    "url": "https://www.whitecross.co.nz/urgent-care-wait-times",
-   "attempted_at": "2026-11-30T21:42:01Z",
+   "attempted_at": "2026-12-01T10:13:19Z",
    "status": "ok",
-   "fetched_at": "2026-11-30T21:42:01Z",
-   "last_success_at": "2026-11-30T21:42:01Z",
+   "fetched_at": "2026-12-01T10:13:19Z",
+   "last_success_at": "2026-12-01T10:13:19Z",
    "source_updated_at": null,
    "source_updated_note": "Rendered live on each page load (no timestamp published)",
    "error": null,
@@ -16,7 +16,7 @@
    "next_attempt_at": null,
    "count": 10,
    "http": {
-    "bytes": 29332,
+    "bytes": 29421,
     "last_status": 200,
     "etag": null,
     "last_modified": null
@@ -25,18 +25,18 @@
   "pegasus": {
    "name": "Pegasus 24 Hour Surgery (Christchurch)",
    "url": "https://www.pegasus.health.nz/wait-time-dashboard",
-   "attempted_at": "2026-11-30T21:42:02Z",
+   "attempted_at": "2026-12-01T10:13:20Z",
    "status": "ok",
-   "fetched_at": "2026-11-30T21:42:02Z",
-   "last_success_at": "2026-11-30T21:42:02Z",
-   "source_updated_at": "2026-11-30T21:42:00Z",
+   "fetched_at": "2026-12-01T10:13:20Z",
+   "last_success_at": "2026-12-01T10:13:20Z",
+   "source_updated_at": "2026-12-01T10:13:00Z",
    "source_updated_note": "Page \"Last updated\" text (appears to equal page render time)",
    "error": null,
    "failures": 0,
    "next_attempt_at": null,
    "count": 1,
    "http": {
-    "bytes": 11378,
+    "bytes": 11381,
     "last_status": 200,
     "etag": null,
     "last_modified": null
@@ -45,10 +45,10 @@
   "accidenthealth": {
    "name": "Accident & HealthCare (Tauranga)",
    "url": "https://www.accidenthealth.co.nz/",
-   "attempted_at": "2026-11-30T21:42:04Z",
+   "attempted_at": "2026-12-01T10:13:21Z",
    "status": "ok",
-   "fetched_at": "2026-11-30T21:42:04Z",
-   "last_success_at": "2026-11-30T21:42:04Z",
+   "fetched_at": "2026-12-01T10:13:21Z",
+   "last_success_at": "2026-12-01T10:13:21Z",
    "source_updated_at": null,
    "source_updated_note": "Rendered live on page load; the page itself refreshes every 120 s",
    "error": null,
@@ -56,7 +56,7 @@
    "next_attempt_at": null,
    "count": 1,
    "http": {
-    "bytes": 5853,
+    "bytes": 5847,
     "last_status": 200,
     "etag": null,
     "last_modified": null
@@ -65,21 +65,21 @@
   "anglesea": {
    "name": "Anglesea Clinic (Hamilton)",
    "url": "https://angleseawaittimes.org.nz/waittimes.json",
-   "attempted_at": "2026-11-30T21:42:06Z",
+   "attempted_at": "2026-12-01T10:13:23Z",
    "status": "ok",
-   "fetched_at": "2026-11-30T21:42:06Z",
-   "last_success_at": "2026-11-30T21:42:06Z",
-   "source_updated_at": "2026-11-30T20:58:37Z",
+   "fetched_at": "2026-12-01T10:13:23Z",
+   "last_success_at": "2026-12-01T10:13:23Z",
+   "source_updated_at": "2026-12-01T10:06:05Z",
    "source_updated_note": "HTTP Last-Modified of waittimes.json (updated irregularly)",
    "error": null,
    "failures": 0,
    "next_attempt_at": null,
    "count": 1,
    "http": {
-    "bytes": 82,
+    "bytes": 80,
     "last_status": 200,
-    "etag": "W/\"6b0de37d-60\"",
-    "last_modified": "Mon, 30 Nov 2026 20:58:37 GMT"
+    "etag": "W/\"6b0e9c0d-5f\"",
+    "last_modified": "Tue, 01 Dec 2026 10:06:05 GMT"
    }
   }
  },
@@ -96,12 +96,12 @@
    "website": "https://www.whitecross.co.nz/clinics/ascot-24-7-uc",
    "wait": {
     "type": "busyness",
-    "value": 2,
+    "value": 3,
     "scale_max": 10,
-    "label": "2/10 busyness"
+    "label": "3/10 busyness"
    },
    "source": "whitecross",
-   "fetched_at": "2026-11-30T21:42:01Z",
+   "fetched_at": "2026-12-01T10:13:19Z",
    "stale": false,
    "source_updated_at": null
   },
@@ -112,17 +112,17 @@
    "kind": "urgent",
    "lat": -37.2082148,
    "lon": 174.9084778,
-   "is_open": true,
+   "is_open": false,
    "phone": "09 238 6610",
    "website": "https://www.whitecross.co.nz/clinics/franklin-urgent-care",
    "wait": {
     "type": "busyness",
-    "value": 17,
+    "value": 0,
     "scale_max": 10,
-    "label": "17/10 busyness"
+    "label": "0/10 busyness"
    },
    "source": "whitecross",
-   "fetched_at": "2026-11-30T21:42:01Z",
+   "fetched_at": "2026-12-01T10:13:19Z",
    "stale": false,
    "source_updated_at": null
   },
@@ -138,12 +138,12 @@
    "website": "https://www.whitecross.co.nz/clinics/henderson-24-7-uc",
    "wait": {
     "type": "busyness",
-    "value": 4,
+    "value": 1,
     "scale_max": 10,
-    "label": "4/10 busyness"
+    "label": "1/10 busyness"
    },
    "source": "whitecross",
-   "fetched_at": "2026-11-30T21:42:01Z",
+   "fetched_at": "2026-12-01T10:13:19Z",
    "stale": false,
    "source_updated_at": null
   },
@@ -154,17 +154,17 @@
    "kind": "urgent",
    "lat": -36.912289,
    "lon": 174.728237,
-   "is_open": true,
+   "is_open": false,
    "phone": "09 627 8552",
    "website": "https://www.whitecross.co.nz/clinics/mt-roskill-gp-urgent-care",
    "wait": {
     "type": "busyness",
-    "value": 2,
+    "value": 0,
     "scale_max": 10,
-    "label": "2/10 busyness"
+    "label": "0/10 busyness"
    },
    "source": "whitecross",
-   "fetched_at": "2026-11-30T21:42:01Z",
+   "fetched_at": "2026-12-01T10:13:19Z",
    "stale": false,
    "source_updated_at": null
   },
@@ -180,12 +180,12 @@
    "website": "https://www.whitecross.co.nz/clinics/otara-24-7-gp-uc",
    "wait": {
     "type": "busyness",
-    "value": 4,
+    "value": 5,
     "scale_max": 10,
-    "label": "4/10 busyness"
+    "label": "5/10 busyness"
    },
    "source": "whitecross",
-   "fetched_at": "2026-11-30T21:42:01Z",
+   "fetched_at": "2026-12-01T10:13:19Z",
    "stale": false,
    "source_updated_at": null
   },
@@ -196,17 +196,17 @@
    "kind": "urgent",
    "lat": -36.881544,
    "lon": 174.732052,
-   "is_open": true,
+   "is_open": false,
    "phone": "09 815 3111",
    "website": "https://www.whitecross.co.nz/clinics/st-lukes-uc",
    "wait": {
     "type": "busyness",
-    "value": 3,
+    "value": 0,
     "scale_max": 10,
-    "label": "3/10 busyness"
+    "label": "0/10 busyness"
    },
    "source": "whitecross",
-   "fetched_at": "2026-11-30T21:42:01Z",
+   "fetched_at": "2026-12-01T10:13:19Z",
    "stale": false,
    "source_updated_at": null
   },
@@ -217,17 +217,17 @@
    "kind": "urgent",
    "lat": -35.726629,
    "lon": 174.32647,
-   "is_open": true,
+   "is_open": false,
    "phone": "09 470 1083",
    "website": "https://www.whitecross.co.nz/clinics/whangarei-uc",
    "wait": {
     "type": "busyness",
-    "value": 6,
+    "value": 0,
     "scale_max": 10,
-    "label": "6/10 busyness"
+    "label": "0/10 busyness"
    },
    "source": "whitecross",
-   "fetched_at": "2026-11-30T21:42:01Z",
+   "fetched_at": "2026-12-01T10:13:19Z",
    "stale": false,
    "source_updated_at": null
   },
@@ -238,17 +238,17 @@
    "kind": "urgent",
    "lat": -36.780841,
    "lon": 174.721987,
-   "is_open": true,
+   "is_open": false,
    "phone": "09 444 4244 ext 3",
    "website": "https://www.whitecross.co.nz/clinics/glenfield-gp-uc-1",
    "wait": {
     "type": "busyness",
-    "value": 4,
+    "value": 0,
     "scale_max": 10,
-    "label": "4/10 busyness"
+    "label": "0/10 busyness"
    },
    "source": "whitecross",
-   "fetched_at": "2026-11-30T21:42:01Z",
+   "fetched_at": "2026-12-01T10:13:19Z",
    "stale": false,
    "source_updated_at": null
   },
@@ -259,17 +259,17 @@
    "kind": "urgent",
    "lat": -36.888378,
    "lon": 174.831015,
-   "is_open": true,
+   "is_open": false,
    "phone": "09 570 8899",
    "website": "https://www.whitecross.co.nz/clinics/lunn-ave-gp-uc-1",
    "wait": {
     "type": "busyness",
-    "value": 3,
+    "value": 0,
     "scale_max": 10,
-    "label": "3/10 busyness"
+    "label": "0/10 busyness"
    },
    "source": "whitecross",
-   "fetched_at": "2026-11-30T21:42:01Z",
+   "fetched_at": "2026-12-01T10:13:19Z",
    "stale": false,
    "source_updated_at": null
   },
@@ -280,17 +280,17 @@
    "kind": "urgent",
    "lat": -36.901454,
    "lon": 174.695829,
-   "is_open": true,
+   "is_open": false,
    "phone": "09 828 8912",
    "website": "https://www.whitecross.co.nz/clinics/new-lynn-gp-uc",
    "wait": {
     "type": "busyness",
-    "value": 4,
+    "value": 0,
     "scale_max": 10,
-    "label": "4/10 busyness"
+    "label": "0/10 busyness"
    },
    "source": "whitecross",
-   "fetched_at": "2026-11-30T21:42:01Z",
+   "fetched_at": "2026-12-01T10:13:19Z",
    "stale": false,
    "source_updated_at": null
   },
@@ -306,17 +306,17 @@
    "website": "https://www.24hoursurgery.co.nz/",
    "wait": {
     "type": "minutes",
-    "value": 120,
+    "value": 300,
     "approx_hours": true,
     "plus": false,
-    "label": "~2 h (less-urgent patients)"
+    "label": "~5 h (less-urgent patients)"
    },
-   "patients_waiting": 25,
-   "in_treatment": 11,
-   "time_critical": 2,
-   "source_updated_at": "2026-11-30T21:42:00Z",
+   "patients_waiting": 16,
+   "in_treatment": 15,
+   "time_critical": 0,
+   "source_updated_at": "2026-12-01T10:13:00Z",
    "source": "pegasus",
-   "fetched_at": "2026-11-30T21:42:02Z",
+   "fetched_at": "2026-12-01T10:13:20Z",
    "stale": false
   },
   {
@@ -325,18 +325,18 @@
    "kind": "urgent",
    "lat": -37.6892522,
    "lon": 176.1681636,
-   "is_open": true,
+   "is_open": false,
    "hours": "8am–8pm daily",
    "phone": "07 577 0010",
    "website": "https://www.accidenthealth.co.nz/",
    "wait": {
     "type": "minutes",
-    "value": 190,
-    "label": "3h 10m (non-urgent)"
+    "value": null,
+    "label": "Closed"
    },
-   "patients_waiting": 19,
+   "patients_waiting": null,
    "source": "accidenthealth",
-   "fetched_at": "2026-11-30T21:42:04Z",
+   "fetched_at": "2026-12-01T10:13:21Z",
    "stale": false,
    "source_updated_at": null
   },
@@ -352,14 +352,14 @@
    "website": "https://www.angleseaclinic.org.nz/",
    "wait": {
     "type": "minutes",
-    "value": 195,
-    "label": "3h 15m"
+    "value": 240,
+    "label": "4h 0m"
    },
-   "ed_wait_minutes": 750,
-   "patients_waiting": 20,
-   "source_updated_at": "2026-11-30T20:58:37Z",
+   "ed_wait_minutes": 302,
+   "patients_waiting": 16,
+   "source_updated_at": "2026-12-01T10:06:05Z",
    "source": "anglesea",
-   "fetched_at": "2026-11-30T21:42:06Z",
+   "fetched_at": "2026-12-01T10:13:23Z",
    "stale": false
   }
  ],
