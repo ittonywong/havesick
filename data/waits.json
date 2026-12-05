@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-05T13:31:42Z",
+ "generated_at": "2026-12-05T21:27:32Z",
  "user_agent": "HaveSick/0.2 (personal family wait-time viewer; +https://github.com/ittonywong/havesick)",
  "sources": {
   "whitecross": {
    "name": "White Cross (Auckland & Whangārei)",
    "url": "https://www.whitecross.co.nz/urgent-care-wait-times",
-   "attempted_at": "2026-12-05T13:31:42Z",
+   "attempted_at": "2026-12-05T21:27:32Z",
    "status": "error",
    "error": "ValueError: no clinics parsed (page layout changed?)",
    "fetched_at": "2026-12-01T10:13:19Z",
    "last_success_at": "2026-12-01T10:13:19Z",
    "source_updated_at": null,
    "source_updated_note": "Rendered live on each page load (no timestamp published)",
-   "failures": 7,
-   "next_attempt_at": "2026-12-05T15:30:42Z",
+   "failures": 8,
+   "next_attempt_at": "2026-12-05T23:26:32Z",
    "count": 10,
    "kept_last_good": true,
    "http": {
-    "bytes": 34710,
+    "bytes": 36418,
     "last_status": 200,
     "etag": null,
     "last_modified": null
@@ -26,18 +26,18 @@
   "pegasus": {
    "name": "Pegasus 24 Hour Surgery (Christchurch)",
    "url": "https://www.pegasus.health.nz/wait-time-dashboard",
-   "attempted_at": "2026-12-05T13:31:43Z",
+   "attempted_at": "2026-12-05T21:27:33Z",
    "status": "ok",
-   "fetched_at": "2026-12-05T13:31:43Z",
-   "last_success_at": "2026-12-05T13:31:43Z",
-   "source_updated_at": "2026-12-05T13:31:00Z",
+   "fetched_at": "2026-12-05T21:27:33Z",
+   "last_success_at": "2026-12-05T21:27:33Z",
+   "source_updated_at": "2026-12-05T21:27:00Z",
    "source_updated_note": "Page \"Last updated\" text (appears to equal page render time)",
    "error": null,
    "failures": 0,
    "next_attempt_at": null,
    "count": 1,
    "http": {
-    "bytes": 11378,
+    "bytes": 11379,
     "last_status": 200,
     "etag": null,
     "last_modified": null
@@ -46,10 +46,10 @@
   "accidenthealth": {
    "name": "Accident & HealthCare (Tauranga)",
    "url": "https://www.accidenthealth.co.nz/",
-   "attempted_at": "2026-12-05T13:31:45Z",
+   "attempted_at": "2026-12-05T21:27:35Z",
    "status": "ok",
-   "fetched_at": "2026-12-05T13:31:45Z",
-   "last_success_at": "2026-12-05T13:31:45Z",
+   "fetched_at": "2026-12-05T21:27:35Z",
+   "last_success_at": "2026-12-05T21:27:35Z",
    "source_updated_at": null,
    "source_updated_note": "Rendered live on page load; the page itself refreshes every 120 s",
    "error": null,
@@ -57,7 +57,7 @@
    "next_attempt_at": null,
    "count": 1,
    "http": {
-    "bytes": 5849,
+    "bytes": 5852,
     "last_status": 200,
     "etag": null,
     "last_modified": null
@@ -66,11 +66,11 @@
   "anglesea": {
    "name": "Anglesea Clinic (Hamilton)",
    "url": "https://angleseawaittimes.org.nz/waittimes.json",
-   "attempted_at": "2026-12-05T13:31:46Z",
+   "attempted_at": "2026-12-05T21:27:37Z",
    "status": "ok",
-   "fetched_at": "2026-12-05T13:31:46Z",
-   "last_success_at": "2026-12-05T13:31:46Z",
-   "source_updated_at": "2026-12-05T13:11:01Z",
+   "fetched_at": "2026-12-05T21:27:37Z",
+   "last_success_at": "2026-12-05T21:27:37Z",
+   "source_updated_at": "2026-12-05T21:13:03Z",
    "source_updated_note": "HTTP Last-Modified of waittimes.json (updated irregularly)",
    "error": null,
    "failures": 0,
@@ -79,8 +79,8 @@
    "http": {
     "bytes": 80,
     "last_status": 200,
-    "etag": "W/\"6b140d65-5e\"",
-    "last_modified": "Sat, 05 Dec 2026 13:11:01 GMT"
+    "etag": "W/\"6b147e5f-5f\"",
+    "last_modified": "Sat, 05 Dec 2026 21:13:03 GMT"
    }
   }
  },
@@ -307,17 +307,17 @@
    "website": "https://www.24hoursurgery.co.nz/",
    "wait": {
     "type": "minutes",
-    "value": 300,
+    "value": 180,
     "approx_hours": true,
     "plus": false,
-    "label": "~5 h (less-urgent patients)"
+    "label": "~3 h (less-urgent patients)"
    },
-   "patients_waiting": 6,
-   "in_treatment": 6,
+   "patients_waiting": 33,
+   "in_treatment": 12,
    "time_critical": 1,
-   "source_updated_at": "2026-12-05T13:31:00Z",
+   "source_updated_at": "2026-12-05T21:27:00Z",
    "source": "pegasus",
-   "fetched_at": "2026-12-05T13:31:43Z",
+   "fetched_at": "2026-12-05T21:27:33Z",
    "stale": false
   },
   {
@@ -326,18 +326,18 @@
    "kind": "urgent",
    "lat": -37.6892522,
    "lon": 176.1681636,
-   "is_open": false,
+   "is_open": true,
    "hours": "8am–8pm daily",
    "phone": "07 577 0010",
    "website": "https://www.accidenthealth.co.nz/",
    "wait": {
     "type": "minutes",
-    "value": null,
-    "label": "Closed"
+    "value": 150,
+    "label": "2h 30m (non-urgent)"
    },
-   "patients_waiting": null,
+   "patients_waiting": 15,
    "source": "accidenthealth",
-   "fetched_at": "2026-12-05T13:31:45Z",
+   "fetched_at": "2026-12-05T21:27:35Z",
    "stale": false,
    "source_updated_at": null
   },
@@ -356,32 +356,32 @@
     "value": 120,
     "label": "2h 0m"
    },
-   "ed_wait_minutes": 405,
-   "patients_waiting": 8,
-   "source_updated_at": "2026-12-05T13:11:01Z",
+   "ed_wait_minutes": 510,
+   "patients_waiting": 16,
+   "source_updated_at": "2026-12-05T21:13:03Z",
    "source": "anglesea",
-   "fetched_at": "2026-12-05T13:31:46Z",
+   "fetched_at": "2026-12-05T21:27:37Z",
    "stale": false
   }
  ],
  "robots": {
   "https://www.whitecross.co.nz": {
-   "fetched_at": "2026-12-04T15:57:10Z",
+   "fetched_at": "2026-12-05T21:27:32Z",
    "status": "ok",
    "body": "User-agent: *\r\nDisallow: *?p=*\r\nDisallow: *?q=*\r\nDisallow: /images/*\r\nDisallow: /bundles/*\r\nDisallow: /App_Plugins/*\r\nDisallow: /umbraco/*\r\nDisallow: /api/*\r\nDisallow: *?mode=*\r\nDisallow: *?width=*\r\n"
   },
   "https://www.pegasus.health.nz": {
-   "fetched_at": "2026-12-04T15:57:12Z",
+   "fetched_at": "2026-12-05T21:27:34Z",
    "status": "ok",
    "body": "# robots.txt for https://www.pegasus.health.nz/\n\nsitemap: https://www.pegasus.health.nz/sitemaps-1-sitemap.xml\n\n# live - don't allow web crawlers to index cpresources/ or vendor/\n\nUser-agent: *\nDisallow: /cpresources/\nDisallow: /vendor/\nDisallow: /.env\nDisallow: /cache/\n\n\n# Disallow ChatGPT bot, as there's no benefit to allowing it to index your site\nUser-agent: GPTBot\nDisallow: /\n\n# Disallow Google Bard and Vertex AI bots, as there's no benefit to allowing it to index your site\nUser-agent: Google-Extended\nDisallow: /\n"
   },
   "https://www.accidenthealth.co.nz": {
-   "fetched_at": "2026-12-04T15:57:14Z",
+   "fetched_at": "2026-12-05T21:27:36Z",
    "status": "ok",
    "body": "User-agent: *\nDisallow: /application/attributes\nDisallow: /application/authentication\nDisallow: /application/bootstrap\nDisallow: /application/config\nDisallow: /application/controllers\nDisallow: /application/elements\nDisallow: /application/helpers\nDisallow: /application/jobs\nDisallow: /application/languages\nDisallow: /application/mail\nDisallow: /application/models\nDisallow: /application/page_types\nDisallow: /application/single_pages\nDisallow: /application/views\nDisallow: /ccm/system/captcha/picture\nSitemap: https://www.accidenthealth.co.nz/sitemap.xml\n"
   },
   "https://angleseawaittimes.org.nz": {
-   "fetched_at": "2026-12-04T15:57:16Z",
+   "fetched_at": "2026-12-05T21:27:38Z",
    "status": "ok",
    "body": "# As a condition of accessing this website, you agree to abide by the following\n# content signals:\n\n# (a)  If a content-signal = yes, you may collect content for the corresponding\n#      use.\n# (b)  If a content-signal = no, you may not collect content for the\n#      corresponding use.\n# (c)  If the website operator does not include a content signal for a\n#      corresponding use, the website operator neither grants nor restricts\n#      permission via content signal with respect to the corresponding use.\n\n# The content signals and their meanings are:\n\n# search:   building a search index and providing search results (e.g., returning\n#           hyperlinks and short excerpts from your website's contents). Search does not\n#           include providing AI-generated search summaries.\n# ai-input: inputting content into one or more AI models (e.g., retrieval\n#           augmented generation, grounding, or other real-time taking of content for\n#           generative AI search answers).\n# ai-train: training or fine-tuning AI models.\n\n# ANY RESTRICTIONS EXPRESSED VIA CONTENT SIGNALS ARE EXPRESS RESERVATIONS OF\n# RIGHTS UNDER ARTICLE 4 OF THE EUROPEAN UNION DIRECTIVE 2019/790 ON COPYRIGHT\n# AND RELATED RIGHTS IN THE DIGITAL SINGLE MARKET.\n"
   }
