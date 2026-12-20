@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-20T18:55:36Z",
+ "generated_at": "2026-12-20T22:13:50Z",
  "user_agent": "HaveSick/0.2 (personal family wait-time viewer; +https://github.com/ittonywong/havesick)",
  "sources": {
   "whitecross": {
    "name": "White Cross (Auckland & Whangārei)",
    "url": "https://www.whitecross.co.nz/urgent-care-wait-times",
-   "attempted_at": "2026-12-20T18:55:36Z",
+   "attempted_at": "2026-12-20T22:13:50Z",
    "status": "error",
    "error": "ValueError: no clinics parsed (page layout changed?)",
    "fetched_at": "2026-12-01T10:13:19Z",
    "last_success_at": "2026-12-01T10:13:19Z",
    "source_updated_at": null,
    "source_updated_note": "Rendered live on each page load (no timestamp published)",
-   "failures": 49,
-   "next_attempt_at": "2026-12-20T20:54:36Z",
+   "failures": 50,
+   "next_attempt_at": "2026-12-21T00:12:50Z",
    "count": 10,
    "kept_last_good": true,
    "http": {
-    "bytes": 385879,
+    "bytes": 415585,
     "last_status": 200,
     "etag": null,
     "last_modified": null
@@ -26,18 +26,18 @@
   "pegasus": {
    "name": "Pegasus 24 Hour Surgery (Christchurch)",
    "url": "https://www.pegasus.health.nz/wait-time-dashboard",
-   "attempted_at": "2026-12-20T18:55:38Z",
+   "attempted_at": "2026-12-20T22:13:52Z",
    "status": "ok",
-   "fetched_at": "2026-12-20T18:55:38Z",
-   "last_success_at": "2026-12-20T18:55:38Z",
-   "source_updated_at": "2026-12-20T18:55:00Z",
+   "fetched_at": "2026-12-20T22:13:52Z",
+   "last_success_at": "2026-12-20T22:13:52Z",
+   "source_updated_at": "2026-12-20T22:13:00Z",
    "source_updated_note": "Page \"Last updated\" text (appears to equal page render time)",
    "error": null,
    "failures": 0,
    "next_attempt_at": null,
    "count": 1,
    "http": {
-    "bytes": 11378,
+    "bytes": 11379,
     "last_status": 200,
     "etag": null,
     "last_modified": null
@@ -46,10 +46,10 @@
   "accidenthealth": {
    "name": "Accident & HealthCare (Tauranga)",
    "url": "https://www.accidenthealth.co.nz/",
-   "attempted_at": "2026-12-20T18:55:40Z",
+   "attempted_at": "2026-12-20T22:13:53Z",
    "status": "ok",
-   "fetched_at": "2026-12-20T18:55:40Z",
-   "last_success_at": "2026-12-20T18:55:40Z",
+   "fetched_at": "2026-12-20T22:13:53Z",
+   "last_success_at": "2026-12-20T22:13:53Z",
    "source_updated_at": null,
    "source_updated_note": "Rendered live on page load; the page itself refreshes every 120 s",
    "error": null,
@@ -57,7 +57,7 @@
    "next_attempt_at": null,
    "count": 1,
    "http": {
-    "bytes": 5852,
+    "bytes": 5854,
     "last_status": 200,
     "etag": null,
     "last_modified": null
@@ -66,21 +66,21 @@
   "anglesea": {
    "name": "Anglesea Clinic (Hamilton)",
    "url": "https://angleseawaittimes.org.nz/waittimes.json",
-   "attempted_at": "2026-12-20T18:55:42Z",
+   "attempted_at": "2026-12-20T22:13:54Z",
    "status": "ok",
-   "fetched_at": "2026-12-20T18:55:42Z",
-   "last_success_at": "2026-12-20T18:55:42Z",
-   "source_updated_at": "2026-12-20T18:53:00Z",
+   "fetched_at": "2026-12-20T22:13:54Z",
+   "last_success_at": "2026-12-20T22:13:54Z",
+   "source_updated_at": "2026-12-20T21:30:46Z",
    "source_updated_note": "HTTP Last-Modified of waittimes.json (updated irregularly)",
    "error": null,
    "failures": 0,
    "next_attempt_at": null,
    "count": 1,
    "http": {
-    "bytes": 81,
+    "bytes": 78,
     "last_status": 200,
-    "etag": "W/\"6b28240c-5e\"",
-    "last_modified": "Sun, 20 Dec 2026 18:53:00 GMT"
+    "etag": "W/\"6b284906-60\"",
+    "last_modified": "Sun, 20 Dec 2026 21:30:46 GMT"
    }
   }
  },
@@ -307,17 +307,17 @@
    "website": "https://www.24hoursurgery.co.nz/",
    "wait": {
     "type": "minutes",
-    "value": 180,
+    "value": 120,
     "approx_hours": true,
     "plus": false,
-    "label": "~3 h (less-urgent patients)"
+    "label": "~2 h (less-urgent patients)"
    },
-   "patients_waiting": 11,
-   "in_treatment": 6,
-   "time_critical": 0,
-   "source_updated_at": "2026-12-20T18:55:00Z",
+   "patients_waiting": 29,
+   "in_treatment": 19,
+   "time_critical": 2,
+   "source_updated_at": "2026-12-20T22:13:00Z",
    "source": "pegasus",
-   "fetched_at": "2026-12-20T18:55:38Z",
+   "fetched_at": "2026-12-20T22:13:52Z",
    "stale": false
   },
   {
@@ -326,18 +326,18 @@
    "kind": "urgent",
    "lat": -37.6892522,
    "lon": 176.1681636,
-   "is_open": false,
+   "is_open": true,
    "hours": "8am–8pm daily",
    "phone": "07 577 0010",
    "website": "https://www.accidenthealth.co.nz/",
    "wait": {
     "type": "minutes",
-    "value": 70,
-    "label": "1h 10m (non-urgent)"
+    "value": 150,
+    "label": "2h 30m (non-urgent)"
    },
-   "patients_waiting": 7,
+   "patients_waiting": 15,
    "source": "accidenthealth",
-   "fetched_at": "2026-12-20T18:55:40Z",
+   "fetched_at": "2026-12-20T22:13:53Z",
    "stale": false,
    "source_updated_at": null
   },
@@ -356,11 +356,11 @@
     "value": 150,
     "label": "2h 30m"
    },
-   "ed_wait_minutes": 276,
-   "patients_waiting": 9,
-   "source_updated_at": "2026-12-20T18:53:00Z",
+   "ed_wait_minutes": 750,
+   "patients_waiting": 14,
+   "source_updated_at": "2026-12-20T21:30:46Z",
    "source": "anglesea",
-   "fetched_at": "2026-12-20T18:55:42Z",
+   "fetched_at": "2026-12-20T22:13:54Z",
    "stale": false
   }
  ],
