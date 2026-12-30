@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-30T01:39:35Z",
+ "generated_at": "2026-12-30T08:40:12Z",
  "user_agent": "HaveSick/0.2 (personal family wait-time viewer; +https://github.com/ittonywong/havesick)",
  "sources": {
   "whitecross": {
    "name": "White Cross (Auckland & Whangārei)",
    "url": "https://www.whitecross.co.nz/urgent-care-wait-times",
-   "attempted_at": "2026-12-30T01:39:35Z",
+   "attempted_at": "2026-12-30T08:40:12Z",
    "status": "error",
    "error": "ValueError: no clinics parsed (page layout changed?)",
    "fetched_at": "2026-12-01T10:13:19Z",
    "last_success_at": "2026-12-01T10:13:19Z",
    "source_updated_at": null,
    "source_updated_note": "Rendered live on each page load (no timestamp published)",
-   "failures": 87,
-   "next_attempt_at": "2026-12-30T03:38:35Z",
+   "failures": 88,
+   "next_attempt_at": "2026-12-30T10:39:12Z",
    "count": 10,
    "kept_last_good": true,
    "http": {
-    "bytes": 415638,
+    "bytes": 388260,
     "last_status": 200,
     "etag": null,
     "last_modified": null
@@ -26,11 +26,11 @@
   "pegasus": {
    "name": "Pegasus 24 Hour Surgery (Christchurch)",
    "url": "https://www.pegasus.health.nz/wait-time-dashboard",
-   "attempted_at": "2026-12-30T01:39:37Z",
+   "attempted_at": "2026-12-30T08:40:13Z",
    "status": "ok",
-   "fetched_at": "2026-12-30T01:39:37Z",
-   "last_success_at": "2026-12-30T01:39:37Z",
-   "source_updated_at": "2026-12-30T01:39:00Z",
+   "fetched_at": "2026-12-30T08:40:13Z",
+   "last_success_at": "2026-12-30T08:40:13Z",
+   "source_updated_at": "2026-12-30T08:40:00Z",
    "source_updated_note": "Page \"Last updated\" text (appears to equal page render time)",
    "error": null,
    "failures": 0,
@@ -46,18 +46,19 @@
   "accidenthealth": {
    "name": "Accident & HealthCare (Tauranga)",
    "url": "https://www.accidenthealth.co.nz/",
-   "attempted_at": "2026-12-30T01:39:39Z",
-   "status": "ok",
+   "attempted_at": "2026-12-30T08:40:14Z",
+   "status": "error",
+   "error": "ValueError: unrecognised wait value 'Closing'",
    "fetched_at": "2026-12-30T01:39:39Z",
    "last_success_at": "2026-12-30T01:39:39Z",
    "source_updated_at": null,
    "source_updated_note": "Rendered live on page load; the page itself refreshes every 120 s",
-   "error": null,
-   "failures": 0,
-   "next_attempt_at": null,
+   "failures": 1,
+   "next_attempt_at": "2026-12-30T08:49:14Z",
    "count": 1,
+   "kept_last_good": true,
    "http": {
-    "bytes": 5854,
+    "bytes": 5850,
     "last_status": 200,
     "etag": null,
     "last_modified": null
@@ -66,21 +67,21 @@
   "anglesea": {
    "name": "Anglesea Clinic (Hamilton)",
    "url": "https://angleseawaittimes.org.nz/waittimes.json",
-   "attempted_at": "2026-12-30T01:39:41Z",
+   "attempted_at": "2026-12-30T08:40:15Z",
    "status": "ok",
-   "fetched_at": "2026-12-30T01:39:41Z",
-   "last_success_at": "2026-12-30T01:39:41Z",
-   "source_updated_at": "2026-12-30T01:06:30Z",
+   "fetched_at": "2026-12-30T08:40:15Z",
+   "last_success_at": "2026-12-30T08:40:15Z",
+   "source_updated_at": "2026-12-30T07:39:52Z",
    "source_updated_note": "HTTP Last-Modified of waittimes.json (updated irregularly)",
    "error": null,
    "failures": 0,
    "next_attempt_at": null,
    "count": 1,
    "http": {
-    "bytes": 79,
+    "bytes": 78,
     "last_status": 200,
-    "etag": "W/\"6b345916-60\"",
-    "last_modified": "Wed, 30 Dec 2026 01:06:30 GMT"
+    "etag": "W/\"6b34b548-5f\"",
+    "last_modified": "Wed, 30 Dec 2026 07:39:52 GMT"
    }
   }
  },
@@ -312,12 +313,12 @@
     "plus": false,
     "label": "~3 h (less-urgent patients)"
    },
-   "patients_waiting": 22,
-   "in_treatment": 16,
-   "time_critical": 2,
-   "source_updated_at": "2026-12-30T01:39:00Z",
+   "patients_waiting": 26,
+   "in_treatment": 11,
+   "time_critical": 5,
+   "source_updated_at": "2026-12-30T08:40:00Z",
    "source": "pegasus",
-   "fetched_at": "2026-12-30T01:39:37Z",
+   "fetched_at": "2026-12-30T08:40:13Z",
    "stale": false
   },
   {
@@ -338,7 +339,7 @@
    "patients_waiting": 17,
    "source": "accidenthealth",
    "fetched_at": "2026-12-30T01:39:39Z",
-   "stale": false,
+   "stale": true,
    "source_updated_at": null
   },
   {
@@ -356,11 +357,11 @@
     "value": 330,
     "label": "5h 30m"
    },
-   "ed_wait_minutes": 750,
-   "patients_waiting": 27,
-   "source_updated_at": "2026-12-30T01:06:30Z",
+   "ed_wait_minutes": 450,
+   "patients_waiting": 20,
+   "source_updated_at": "2026-12-30T07:39:52Z",
    "source": "anglesea",
-   "fetched_at": "2026-12-30T01:39:41Z",
+   "fetched_at": "2026-12-30T08:40:15Z",
    "stale": false
   }
  ],
